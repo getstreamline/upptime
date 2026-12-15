@@ -4,18 +4,20 @@
     "url": "https://www.getstreamline.com",
     "icon": "https://icons.duckduckgo.com/ip3/www.getstreamline.com.ico",
     "slug": "streamline-landing",
-    "status": "up",
+    "status": "down",
     "uptime": "100.00%",
-    "uptimeDay": "100.00%",
+    "uptimeDay": "99.98%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 211,
-    "timeDay": 240,
-    "timeWeek": 166,
-    "timeMonth": 165,
+    "time": 210,
+    "timeDay": 144,
+    "timeWeek": 151,
+    "timeMonth": 161,
     "timeYear": 194,
-    "dailyMinutesDown": {}
+    "dailyMinutesDown": {
+      "2026-12-15": 0
+    }
   },
   {
     "name": "Special Districts Backend",
@@ -72,17 +74,19 @@
     "url": "https://www.checkmydistrict.org",
     "icon": "https://icons.duckduckgo.com/ip3/www.checkmydistrict.org.ico",
     "slug": "check-my-district",
-    "status": "up",
+    "status": "down",
     "uptime": "100.00%",
-    "uptimeDay": "100.00%",
+    "uptimeDay": "99.98%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 291,
-    "timeDay": 163,
-    "timeWeek": 176,
-    "timeMonth": 188,
+    "time": 290,
+    "timeDay": 105,
+    "timeWeek": 160,
+    "timeMonth": 184,
     "timeYear": 270,
-    "dailyMinutesDown": {}
+    "dailyMinutesDown": {
+      "2026-12-15": 0
+    }
   }
 ]
